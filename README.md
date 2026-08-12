@@ -39,7 +39,7 @@ Over 9 years I've built products from zero to millions of users, led AI systems 
   </tr>
   <tr>
     <td align="center" width="25%">
-      <h3>GenAI Kindle</h3>
+      <h3>Led 1st Kindle with AI</h3>
       led first-gen AI-enabled Kindle at Amazon
     </td>
     <td align="center" width="25%">
