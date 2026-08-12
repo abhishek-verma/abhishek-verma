@@ -2,7 +2,7 @@
 
 # Abhishek Verma
 
-**Staff Engineer · Founder · AI Platforms**
+**Engineering Leader · Founder · AI Platforms**
 
 Bengaluru, India
 
