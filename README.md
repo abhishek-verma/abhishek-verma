@@ -2,7 +2,7 @@
 
 # Abhishek Verma
 
-**Engineering Leader · Founder · AI Platforms**
+**Staff Software Engineer at Emergent · Founder · AI Platforms**
 
 Bengaluru, India
 
@@ -12,7 +12,7 @@ Bengaluru, India
 
 <br />
 
-Over 9 years I've built products from zero to millions of users, led AI systems at Amazon scale, and run engineering orgs as both Staff Engineer and founder. I care about platforms that compound - agentic systems, RAG that holds up in production, and architecture that teams can actually ship on.
+Currently leading the Mobile Build charter at [Emergent](https://emergent.sh). Over 9 years I've built products from zero to millions of users, led AI systems at Amazon scale, and run engineering orgs as both Staff Engineer and founder. I care about platforms that compound - agentic systems, RAG that holds up in production, and architecture that teams can actually ship on.
 
 ---
 
@@ -61,7 +61,13 @@ Over 9 years I've built products from zero to millions of users, led AI systems 
 
 ## Experience
 
-<a href="https://dobr.ai"><img src="./assets/logos/dobr.png" width="20" height="20" align="absmiddle" alt="Dobr.AI"> <strong>Dobr.AI</strong></a> · Founder &amp; CTO · <code>2024 – Present</code>
+<a href="https://emergent.sh"><img src="./assets/logos/emergent.png" width="20" height="20" align="absmiddle" alt="Emergent"> <strong>Emergent</strong></a> · Staff Software Engineer · <code>2026 – Present</code>
+
+Leading the Mobile Build charter — owning the platform capabilities that enable customers to build and ship mobile apps on Emergent.
+
+---
+
+<a href="https://dobr.ai"><img src="./assets/logos/dobr.png" width="20" height="20" align="absmiddle" alt="Dobr.AI"> <strong>Dobr.AI</strong></a> · Founder &amp; CTO · <code>2024 – 2026</code>
 
 Voice-based AI technical interviewing. Built cloud-native AWS microservices for thousands of concurrent interviews, an in-house agent orchestration framework (~1.5s latency), and cheating-detection via behavioral signals and validation agents.
 
@@ -200,9 +206,9 @@ I write about AI engineering, platforms, and building in public on <a href="http
 
 <div align="center">
 
-## Let's talk
+## Let's connect
 
-Open to **Staff Engineer** and **Director of Engineering** roles where deep IC work, platform architecture, and technical strategy matter - especially AI-native and platform-heavy teams.
+Currently leading Mobile Build at **Emergent**. Always happy to talk AI platforms, mobile engineering, Pane, LoomStack, or hard agent and RAG problems.
 
 <br />
 
