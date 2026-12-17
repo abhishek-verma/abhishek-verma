@@ -2,7 +2,7 @@
 
 # Abhishek Verma
 
-**Staff Software Engineer at Emergent · Founder · AI Platforms**
+**Staff Software Engineer at Emergent · Founder**
 
 Bengaluru, India
 
