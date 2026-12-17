@@ -63,7 +63,7 @@ Over 9 years I've built products from zero to millions of users, led AI systems 
 
 <a href="https://emergent.sh"><img src="./assets/logos/emergent.png" width="20" height="20" align="absmiddle" alt="Emergent"> <strong>Emergent</strong></a> · Staff Software Engineer · <code>2026 – Present</code>
 
-Leading the Mobile Build charter — owning the platform capabilities that enable customers to build and ship mobile apps on Emergent.
+Leading the Mobile Build charter, owning the platform capabilities that enable customers to build and ship mobile apps on Emergent.
 
 ---
 
@@ -101,7 +101,7 @@ Solo-built Android utilities to <strong>3M+</strong> users. Featured on Gizmodo,
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/abhishek-verma/Pane">
-        <img src="https://raw.githubusercontent.com/abhishek-verma/Pane/main/assets/branding/png/pane-poster-1280.png" alt="Pane — a browser with a soul" />
+        <img src="https://raw.githubusercontent.com/abhishek-verma/Pane/main/assets/branding/png/pane-poster-1280.png" alt="Pane - a browser with a soul" />
       </a>
       <br />
       <strong><a href="https://github.com/abhishek-verma/Pane">Pane</a></strong>
@@ -110,7 +110,7 @@ Solo-built Android utilities to <strong>3M+</strong> users. Featured on Gizmodo,
     </td>
     <td width="50%" valign="top">
       <a href="https://loomstack.co">
-        <img src="./assets/loomstack-poster-1280.png" alt="LoomStack — orchestration for AI-native engineering" />
+        <img src="./assets/loomstack-poster-1280.png" alt="LoomStack - orchestration for AI-native engineering" />
       </a>
       <br />
       <strong><a href="https://loomstack.co">LoomStack</a></strong>
