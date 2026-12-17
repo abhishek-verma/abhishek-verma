@@ -63,7 +63,7 @@ Over 9 years I've built products from zero to millions of users, led AI systems 
 
 <a href="https://emergent.sh"><img src="./assets/logos/emergent.png" width="20" height="20" align="absmiddle" alt="Emergent"> <strong>Emergent</strong></a> · Staff Software Engineer · <code>2026 – Present</code>
 
-Leading the Mobile Build charter, owning the platform capabilities that enable customers to build and ship mobile apps on Emergent.
+Leading the Expo charter, owning the platform capabilities that enable customers to build and ship mobile apps on Emergent.
 
 ---
 
@@ -208,7 +208,7 @@ I write about AI engineering, platforms, and building in public on <a href="http
 
 ## Let's connect
 
-Currently leading Mobile Build at **Emergent**. Always happy to talk AI platforms, mobile engineering, Pane, LoomStack, or hard agent and RAG problems.
+Currently leading the Expo charter at **Emergent**. Always happy to talk AI platforms, mobile engineering, Pane, LoomStack, or hard agent and RAG problems.
 
 <br />
 
